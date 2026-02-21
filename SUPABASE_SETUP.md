@@ -24,8 +24,8 @@ This guide will help you migrate the Instagram Automation System from PostgreSQL
 Once your project is created, go to Settings > API:
 
 1. **Project URL**: `https://your-project-ref.supabase.co`
-2. **Anon Key**: `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...` (public key)
-3. **Service Role Key**: `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...` (secret key)
+2. **Anon Key**: `your-anon-key-here` (public key)
+3. **Service Role Key**: `your-service-role-key-here` (secret key)
 
 ## Step 3: Update Environment Variables
 
